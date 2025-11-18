@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bodybuilding Web App</title>
+    <link rel="stylesheet" href="Css of web.css">
+</head>
+<body>
+    <header>
+        <h1>Fit-Craft</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#workout">Workout Plan</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>Welcome to Your Fitness Journey</h2>
+            <p>Unlock Your Potential: Customized Workouts Designed to Fit Your Body and Goals!</p>
+        </section>
+
+        <section id="profile">
+            <h2>Your Profile</h2>
+            <form id="user-profile-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" required>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="height">Height (cm):</label>
+                <input type="number" id="height" name="height" required>
+
+                <label for="weight">Weight (kg):</label>
+                <input type="number" id="weight" name="weight" required>
+
+                <label for="body-type">Body Type:</label>
+                <select id="body-type" name="body-type" required>
+                    <option value="">Select body type</option>
+                    <option value="ectomorph">Ectomorph</option>
+                    <option value="mesomorph">Mesomorph</option>
+                    <option value="endomorph">Endomorph</option>
+                </select>
+
+                <label for="fitness-goal">Fitness Goal:</label>
+                <select id="fitness-goal" name="fitness-goal" required>
+                    <option value="">Select fitness goal</option>
+                    <option value="fat-loss">Fat Loss</option>
+                    <option value="muscle-gain">Muscle Gain</option>
+                    <option value="strength">Strength</option>
+                    <option value="endurance">Endurance</option>
+                </select>
+
+                <label for="experience-level">Experience Level:</label>
+                <select id="experience-level" name="experience-level" required>
+                    <option value="">Select experience level</option>
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                </select>
+
+                <label for="days-per-week">Days Available for Workout per Week:</label>
+                <input type="number" id="days-per-week" name="days-per-week" min="1" max="7" required>
+
+                <label for="equipment-access">Equipment Access:</label>
+                <select id="equipment-access" name="equipment-access" required>
+                    <option value="">Select equipment access</option>
+                    <option value="home">Home/Minimal</option>
+                    <option value="gym">Full Gym</option>
+                </select>
+
+                <button type="submit">Generate Workout Plan</button>
+            </form>
+        </section>
+
+        <section id="workout">
+            <h2>Your Personalized Workout Plan</h2>
+            <div id="workout-plan">
+                <!-- Generated workout plan will be displayed here -->
+            </div>
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Fit-Craft App. All rights reserved.</p>
+        
+    </footer>
+
+    <script src="j.js"></script>
+</body>
+</html>

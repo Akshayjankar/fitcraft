@@ -1,0 +1,187 @@
+/* styles.css */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #FFFFFF; /* White text for visibility */
+    background-color: #000000; /* Solid black background */
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 2rem;
+}
+
+header {
+    background: linear-gradient(135deg, #8B0A1A, #000000); /* Black and red gradient */
+    color: #FFFFFF; /* White text */
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #FFFFFF; /* White text */
+    margin-left: 1rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    list-style-type: none;
+    background-color: #8b130a; /* Darker red for nav */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+    
+}
+
+nav ul li {
+    margin-right: 2rem;
+}
+
+nav ul li a {
+    color: #FFFFFF; /* White text */
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #000000; /* Black on hover */
+    background-color: #FF3737; /* Bright red on hover */
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+}
+
+main {
+    padding: 4rem 0;
+}
+
+section {
+    background-color: #1A1A1A; /* Dark gray for sections */
+    color: #FFFFFF; /* White text */
+    margin-bottom: 2rem;
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.8);
+}
+
+h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    border-bottom: 2px solid #FF3737; /* Bright red border */
+    padding-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+}
+
+form {
+    display: grid;
+    gap: 1.5rem;
+}
+
+label {
+    font-weight: bold;
+    color: #FF3737; /* Bright red for labels */
+}
+
+input, select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #8B0A1A; /* Dark red border */
+    border-radius: 6px;
+    background-color: #2F2F2F; /* Dark background for inputs */
+    color: #FFFFFF; /* White text for inputs */
+}
+
+button {
+    background: linear-gradient(135deg, #FF3737, #B22222); /* Gradient from bright red to firebrick red */
+    color: #FFFFFF; /* White text for buttons */
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #8B0A1A; /* Darker red on hover */
+    transform: translateY(-3px);
+}
+
+#workout-plan {
+    background-color: #2F2F2F; /* Darker workout plan background */
+    padding: 2rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+    text-align: center;
+}
+
+#video-player {
+    margin-top: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+footer {
+    background: linear-gradient(135deg, #8B0A1A, #000000); /* Black and red gradient */
+    color: #FFFFFF; /* White text */
+    text-align: center;
+    padding: 1.5rem 0;
+    position: relative; /* Changed to relative for proper positioning */
+    width: 100%;
+    border-top: 3px solid #FF3737;
+    margin-top: 2rem; /* Added space above footer */
+}
+
+footer p {
+    font-size: 0.9rem;
+    letter-spacing: 0.05rem;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul li {
+        margin-bottom: 1rem;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    section {
+        padding: 2rem;
+    }
+}
